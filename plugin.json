@@ -1,0 +1,10 @@
+{
+  "name": "Guide Filters",
+  "author": "Areinu",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["guides", "language", "overlay"],
+    "description": "Filter guides by language and category, and sort by popularity, rating or publication date."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "decky-guides",
+  "type": "module",
+  "version": "0.1.4",
+  "author": "Areinu",
+  "description": "Filter Steam guides by language, category and popularity",
+  "scripts": {
+    "test": "node --test",
+    "build": "node --check src/index.js && python build.py"
+  }
+}

@@ -1,0 +1,9 @@
+dist/
+node_modules/
+__pycache__/
+*.pyc
+*.zip
+*.bundle
+guide-debug.json
+diagnose.mjs
+test.txt.txt
